@@ -1,22 +1,24 @@
 # Aldo Herrera
 
-### Full-Stack Engineer | Mobile + AI
+### Founder & Full-Stack Software Engineer | Web, Mobile & AI Systems
 
-Building production mobile apps and REST APIs across React Native, Flask, Postgres, and AI providers. Recently shipped a contractor field-services app for an oil-services workflow with biometric auth, GPS proximity verification, AI-assisted photo analysis, and offline-first sync.
+Founder of **Aldo Website LLC** in Park City, Utah, building production web platforms, cross-platform mobile apps, and AI workflows across Next.js 15, React Native / Expo, TypeScript, Flask, and PostgreSQL. Shipped **Aldo's Toolkit** natively to the Apple App Store and Google Play alongside bilingual SaaS quoting portals, Stripe Embedded Checkout flows, and Row-Level Security (RLS) Supabase architectures.
 
-**Coding Temple 2025 grad. Open to full-stack, mobile, and AI engineering roles.**
+**Coding Temple Software Engineering graduate. Building in public from Park City, UT.**
 
 ---
 
-### Featured Project
+### Featured Production Systems
 
-**Field Force Contractor** | Production mobile app for an oil-services field workflow
+**Aldo Website LLC & Aldo's Toolkit** | Cross-platform mobile app (iOS & Android) + bilingual SaaS platform ([aldowebsitellc.com](https://aldowebsitellc.com))
 
-- Architected and shipped end to end across React Native, Flask, and Supabase
-- Owned team infrastructure: shared Postgres, Render auto-deploy, fork-based Git workflow across four contributors
-- Built an offline-first photo pipeline with a SQLite outbox, idempotent retry, and content hashing so no data is lost in low-connectivity field conditions
-- Integrated Gemini 2.5 Flash + Anthropic Claude fallback for chat, photo analysis with severity scoring, and voice-dictated inspection reports
-- Designed a layered pre-task verification flow: biometric, 6-digit PIN fallback, 100-foot GPS proximity check, and PPE checklist before status transitions to IN_PROGRESS
+- Architected an npm-workspaces + Turborepo monorepo powering bilingual (EN/ES) sales funnels, an admin console, a digital shop with Stripe Embedded Checkout, and a Python / Flask background worker
+- Published **Aldo's Toolkit** to the Apple App Store and Google Play with biometric password vaulting, cloud-synced Markdown docs & GitHub repository reader, native lock-screen audio briefings, and live client telemetry
+- Hardened 85+ PostgreSQL migrations with strict Row-Level Security, trigger-guarded ownership columns, Content-Security-Policy enforcement, and atomic Stripe webhook deduplication
+
+**Window Shop & Glass** | Bilingual instant glass-quoting & operations platform ([windowshopglass.com](https://windowshopglass.com))
+
+- Engineered a bilingual (English & Spanish) custom glass estimation, customer intake, and Stripe payment platform backed by an isolated tenant database and strict RLS policies
 
 ---
 
@@ -35,7 +37,6 @@ Building production mobile apps and REST APIs across React Native, Flask, Postgr
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
@@ -45,16 +46,15 @@ Building production mobile apps and REST APIs across React Native, Flask, Postgr
 
 ### Currently
 
-- **Open to roles** in full-stack, mobile, or AI-adjacent engineering. Remote, hybrid, or on-site around Park City, UT.
-- **Studying** cybersecurity, expanding into security-aware engineering and defensive coding practices.
-- **Reading** *Continuous Delivery* (Humble & Farley) and Google's *Site Reliability Engineering*, sharpening on deploy pipelines, observability, and incident response.
-- **Learning** backup automation and OAuth scopes: backing up ~760 GiB (43k files) from an external SSD to Google Drive with rclone, a resumable PowerShell runner and my own least-privilege Google OAuth client. [Learning notes (PDF)](https://github.com/Aldonvacriates/Aldonvacriates/blob/main/learning/rclone-google-drive-backup.pdf)
+- **Running** [Aldo Website LLC](https://aldowebsitellc.com) & [aldowebsite.com](https://www.aldowebsite.com) in Park City, UT: custom websites, bilingual portals, and 24/7 AI assistants for growing businesses.
+- **Studying** cybersecurity (eJPT & CompTIA Security+ SY0-701), applying defensive OWASP practices across every production build.
+- **Reading** *Continuous Delivery* (Humble & Farley) and Google's *Site Reliability Engineering*.
 
 ---
 
 ### Get in touch
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aldowebsitellc.xyz)
+[![Website](https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=78C8B4)](https://aldowebsitellc.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aldoph)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aldo@aldowebsitellc.xyz)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@aldowebsitellc.com)
 [![Credential](https://img.shields.io/badge/Credential-1F2937?style=for-the-badge&logo=verified&logoColor=white)](https://www.credential.net/profile/aldowebsite/wallet)
