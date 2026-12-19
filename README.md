@@ -2,7 +2,7 @@
 
 ### Founder & Full-Stack Software Engineer | Web, Mobile & AI Systems
 
-Founder of **Aldo Website LLC** in Park City, Utah, building production web platforms, cross-platform mobile apps, and AI workflows across Next.js 15, React Native / Expo, TypeScript, Flask, and PostgreSQL. Shipped **Aldo's Toolkit** natively to the Apple App Store and Google Play alongside bilingual SaaS quoting portals, Stripe Embedded Checkout flows, and Row-Level Security (RLS) Supabase architectures.
+Founder of **[Aldo Website LLC](https://aldowebsitellc.com)** in Park City, Utah, building production web platforms, cross-platform mobile apps, and AI workflows across Next.js 15, React Native / Expo, TypeScript, Flask, and PostgreSQL. Shipped **Aldo's Toolkit** natively to the Apple App Store and Google Play alongside bilingual SaaS quoting portals, Stripe Embedded Checkout flows, and Row-Level Security (RLS) Supabase architectures.
 
 **Coding Temple Software Engineering graduate. Building in public from Park City, UT.**
 
@@ -19,6 +19,15 @@ Founder of **Aldo Website LLC** in Park City, Utah, building production web plat
 **Window Shop & Glass** | Bilingual instant glass-quoting & operations platform ([windowshopglass.com](https://windowshopglass.com))
 
 - Engineered a bilingual (English & Spanish) custom glass estimation, customer intake, and Stripe payment platform backed by an isolated tenant database and strict RLS policies
+
+---
+
+### Live Open-Source Web Apps
+
+| Project | Stack & Architecture | Links |
+| --- | --- | --- |
+| **Task Manager TS** | React 19, TypeScript 5.9, Zod 4, Supabase Auth + PostgreSQL RLS, URL-synced filters, bilingual `EN/ES`, 1-click Demo Mode, 11 unit tests & CI | [Live Demo](https://task-manager-ts-six.vercel.app) · [Source](https://github.com/Aldonvacriates/task-manager-ts) |
+| **API Dashboard** | Zero-dependency vanilla ES modules consuming 12 live public REST APIs across 4 sections, `AbortController` cancellation, Symbol-guarded XSS escaping, `EN/ES`, 25 unit tests & CI | [Live Demo](https://api-dashboard-fawn.vercel.app) · [Source](https://github.com/Aldonvacriates/api-dashboard) |
 
 ---
 
@@ -54,7 +63,8 @@ Founder of **Aldo Website LLC** in Park City, Utah, building production web plat
 
 ### Get in touch
 
-[![Website](https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=78C8B4)](https://aldowebsitellc.com)
+[![Studio](https://img.shields.io/badge/Aldo_Website_LLC-0F172A?style=for-the-badge&logo=googlechrome&logoColor=78C8B4)](https://aldowebsitellc.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-070B10?style=for-the-badge&logo=vercel&logoColor=white)](https://www.aldowebsite.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aldoph)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@aldowebsitellc.com)
 [![Credential](https://img.shields.io/badge/Credential-1F2937?style=for-the-badge&logo=verified&logoColor=white)](https://www.credential.net/profile/aldowebsite/wallet)
